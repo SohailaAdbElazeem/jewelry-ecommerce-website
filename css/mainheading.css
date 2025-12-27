@@ -1,0 +1,175 @@
+ 
+
+
+/* Styling for the main heading */
+ 
+
+/* start component  */
+/* .main-heading {
+    padding: 100px;
+    text-align: center;
+}
+
+.main-heading h2 {
+    font-weight: normal;
+    font-size: 40px;
+    position: relative;
+    margin-bottom: 70px;
+    text-transform: capitalize;
+}
+
+.main-heading h2::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 2px;
+    background-color: #333;
+    bottom: -30px;
+    width: 150px;
+} */
+
+/* Replace circle with an icon (like Font Awesome's star) */
+/* .main-heading h2::after {
+    content: '\f1d8 \f1d8  \f1d8';
+    font-family: 'Font Awesome 5 Free'; 
+    font-weight: 900; 
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 24px; 
+    color: var(--orange-color); 
+    bottom: -44px;
+}
+
+.main-heading p {
+    font-size: 20px;
+    margin: 0 auto 10px;
+    color: #777;
+} */
+/* end component  */
+
+
+/* Create 3 diamond icons centered on the line */
+ 
+ 
+
+/* start component  */
+ /* Start component */
+/* Start component */
+ /* Start component */
+.main-heading {
+    padding: 60px;
+    text-align: center;
+}
+
+.main-heading h3 {
+    font-weight: normal;
+    font-size: 25px;
+    font-weight: 600;
+    position: relative;
+    margin-bottom: 20px; 
+    text-transform: capitalize;
+    color:black
+}
+
+.main-heading h3::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 1px;
+    background-color: #333;
+    background: linear-gradient(orange 50%,rgba(230, 89, 38, 0.851) 70%,#eee 100%);
+    bottom: -30px;
+    width: 200px;
+    
+}
+
+/* Style for the ul to center the list */
+.main-heading ul {
+    display: flex;
+    justify-content: center;
+    padding: 0; 
+    margin: 0; 
+    list-style: none; 
+    /* gap: 1px;  */
+    width: 100%; 
+    max-width: 500px; 
+    margin-left: auto; 
+    margin-right: auto; 
+    
+ }
+
+ .main-heading ul li {
+     display: inline-block;  
+    font-size: 14px;
+    color: var(--orange-color);
+    border: 1px solid var(--orange-color);
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #eee;
+   position: relative;
+
+}
+
+.main-heading ul li span {
+    position: absolute;
+    display: block;
+    padding: 5px 4px;
+}
+ 
+.main-heading p {
+    color: var(--ligth-color);
+    font-size: 16px;
+    padding-top: 20px;
+}
+
+
+
+/* ///////////////////////////////////////// */
+
+
+/* .main-heading {
+    padding:100px;
+    text-align: center;
+
+}
+.main-heading h2 {
+        font-weight: normal;
+        font-size: 40px;
+        position: relative;
+        margin-bottom: 70px;
+        text-transform: capitalize;
+}
+.main-heading h2::before  {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 2px;
+    background-color: #333;
+    bottom: -30px;
+    width: 120px;
+}
+.main-heading h2::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    font-size: 16px;
+    border: 2px solid #333;
+    bottom: -37px;
+    background-color: #eee;
+}
+.main-heading p {
+    font-size: 20px;
+    margin: 0 auto 10px;
+    color:#777;
+}
+ */
+
